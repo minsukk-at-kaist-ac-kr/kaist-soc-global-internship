@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Summer Research Internship 2027 | KAIST School of Computing</title>
+  <meta name="description" content="Spend eight weeks in a KAIST computing lab in Daejeon, South Korea. Undergraduate students at universities outside Korea can apply by 6 January 2027.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://soc-global-internship.kaist.ac.kr/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23004baa'/%3E%3Cpath d='M7 6h5v8l8-8h6l-9 10 9 10h-6l-8-9v9H7z' fill='white'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --navy:#0c2547; --ink:#2d4561; --blue:#0953bd; --dark:#043f96;
+      --line:#d8e3ef; --pale:#eff6ff; --gutter:clamp(1.3rem,6.9vw,8rem);
+    }
+    *{box-sizing:border-box}
+    body,h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+    body{font:1.0625rem/1.58 Campus,Arial,sans-serif;background:white;color:var(--ink);-webkit-font-smoothing:antialiased}
+    a{color:var(--blue);text-underline-offset:.22em;text-decoration-thickness:1px}
+    a:hover{color:var(--dark);text-decoration-thickness:2px}
+    button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0}
+    a:focus-visible,button:focus-visible{outline:3px solid #de7516;outline-offset:5px}
+    svg{width:1.375rem;height:1.375rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    .page{width:min(76rem,100% - var(--gutter) * 2);margin-inline:auto}
+    .skip{position:absolute;top:-10rem;z-index:10;background:white;padding:.5rem}
+    .skip:focus{left:1rem;top:1rem}
+    header{position:relative;z-index:3;background:white}
+    .top{min-height:5.1rem;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+    .brand{display:inline-flex;align-items:center;gap:1rem;color:var(--navy);font-weight:700;letter-spacing:-.035em;font-size:1.28rem;text-decoration:none}
+    .brand img{width:8.3rem;margin-left:-.65rem;margin-right:-.65rem;height:auto}
+    .brand span{padding-left:1.05rem;border-left:1px solid #c3d0de;line-height:1.38}
+    .menu{display:none}
+    nav{display:flex;align-items:center;gap:clamp(1.45rem,3vw,3.25rem);font-size:1rem;font-weight:700}
+    nav a{text-decoration:none;color:var(--navy)}
+    nav a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:.44em}
+    .hero{position:relative;isolation:isolate;overflow:hidden;background:#edf6ff}
+    .scene{position:absolute;inset:0 0 0 auto;width:54%;z-index:-1;
+      clip-path:ellipse(97.3% 135% at 100% 65%);background:#bddff8}
+    .scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:49% 51%}
+    .intro{padding-block:clamp(4.5rem,5.6vw,5.5rem) clamp(4.75rem,6vw,6.4rem);width:52%}
+    .location{display:flex;align-items:center;gap:.46rem;color:var(--blue);font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.105em}
+    .location svg{width:1.18rem;height:1.18rem;stroke-width:2.1}
+    h1,h2,h3,strong,dt{font-weight:700;color:var(--navy)}
+    h1{font-size:clamp(2.375rem,4.7vw,4.28rem);letter-spacing:-.053em;line-height:1.035;margin:1.4rem 0 1.3rem}
+    h1 em{font-style:normal;color:var(--blue)}
+    .intro p{max-width:87%;width:25em;text-wrap:pretty;font-size:clamp(1.125rem,1.44vw,1.33rem);line-height:1.5;letter-spacing:-.015em}
+    .actions{display:flex;align-items:center;gap:1rem 1.7rem;margin-top:2.12rem;flex-wrap:wrap}
+    .button,.flyer{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-size:1rem;line-height:1.25;font-weight:700;text-decoration:none;min-height:3.25rem}
+    .button{border-radius:.5rem;background:var(--blue);color:white;padding:.85rem 1.6rem}
+    .button:hover{color:white;background:var(--dark)}
+    .flyer{color:#104990}
+    .short{display:none}
+    .flyer:hover{text-decoration:underline}
+    .flyer svg{width:1.24rem;height:1.24rem;stroke-width:2}
+    .facts{display:grid;grid-template-columns:1fr 1.16fr .86fr;padding-block:2.25rem;border-bottom:1px solid var(--line)}
+    .fact{display:grid;align-items:center;grid-template-columns:auto 1fr;column-gap:1rem}
+    .fact+.fact{padding-left:clamp(1.6rem,4.35vw,4rem);border-left:1px solid var(--line)}
+    .fact svg{width:2.28rem;height:2.28rem;color:var(--blue);stroke-width:1.55}
+    .fact dt{font-size:.94rem;color:#506580;font-weight:400}
+    .fact dd{font-weight:700;font-size:clamp(1.06rem,1.48vw,1.34rem);letter-spacing:-.025em;color:var(--navy);line-height:1.32;margin-top:.19rem}
+    .fact .symbol{grid-column:1;grid-row:1/3;display:flex;align-items:center;margin:0}
+    .fact dt,.fact dd:not(.symbol){grid-column:2}
+    .fact dt{grid-row:1}
+    .overview,.apply{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(3.7rem,8vw,8rem);row-gap:2.35rem;padding-block:clamp(3.25rem,5vw,5rem)}
+    h2{font-size:clamp(1.9rem,2.53vw,2.35rem);line-height:1.14;letter-spacing:-.044em;margin-bottom:1.25rem}
+    h3{font-size:1.15rem;letter-spacing:-.018em;line-height:1.4;margin-bottom:.25rem}
+    p+p{margin-top:.85rem}
+    .overview a{font-size:1rem;font-weight:700}
+    .overview .explore{margin-top:1rem}
+    .support{padding-left:0;list-style:none;display:grid;gap:.55rem}
+    .support li{display:flex;gap:.77rem;align-items:flex-start}
+    .support svg{margin-top:.15rem;color:var(--blue)}
+    .note{margin-top:1.125rem;font-size:.95rem;color:#536985;line-height:1.5}
+    .apply-bg{background:#f1f6fc}
+    .apply{align-items:start;grid-template-columns:1.06fr 1fr}
+    .requirements{padding:0;list-style:none;display:grid;gap:1.3rem;margin-top:1.7rem}
+    .requirements li{display:flex;gap:1rem}
+    .requirements .num{font-weight:700;letter-spacing:-.03em;line-height:1.4;color:var(--blue);font-size:1.15rem;min-width:1.5rem}
+    .requirements p{font-size:1rem}
+    .submission{padding:clamp(1.4rem,2.7vw,2.5rem);border:1px solid #d6e4f4;border-radius:1rem;background:white}
+    .submission h3{font-size:1.42rem;letter-spacing:-.03em}
+    .local{font-size:.94rem;color:#546b85;margin:.24rem 0 1.3rem}
+    .mail{border-top:1px solid var(--line);padding-top:1.2rem;font-size:1rem}
+    .mail .recipient{font-weight:700}
+    .subject-label{margin:1.1rem 0 .5rem;color:var(--navy);font-weight:700;font-size:.93rem}
+    #subject{text-wrap:balance}
+    .requirements h3{text-wrap:balance}
+    .subject{padding:.82rem .95rem;display:flex;align-items:center;gap:.68rem;border-radius:.5rem;background:#f1f6fc;justify-content:space-between;font-size:.94rem;line-height:1.55;overflow-wrap:anywhere}
+    .copy{flex:none;white-space:nowrap;display:none;align-items:center;justify-content:center;gap:.3rem;font-size:.89rem;color:var(--blue);font-weight:700;min-height:2.5rem}
+    .js .copy{display:inline-flex}
+    .copy svg{height:1.09rem;width:1.09rem}
+    .copy:hover{text-decoration:underline}
+    .mail .button{margin-top:1.45rem;width:100%}
+    .hint{font-size:.91rem;color:#51647d;margin-top:.7rem;text-align:center;line-height:1.42}
+    footer .page{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding-block:2.35rem;font-size:.95rem}
+    footer strong{display:block;font-size:1.06rem}
+    footer a{font-weight:700;display:flex;align-items:center;gap:.52rem}
+    .visually-hidden{clip-path:inset(50%);width:1px;height:1px;position:absolute;overflow:hidden;white-space:nowrap}
+    section[id],footer{scroll-margin-top:1.5rem}
+    @media(prefers-reduced-motion:no-preference){
+      html{scroll-behavior:smooth}
+      a{transition:color .16s,background-color .16s}
+    }
+    @media(min-width:1600px){
+      .scene{width:calc(50% + 3.5rem)}
+      .hero{min-height:clamp(34rem,30vw,43rem);display:flex;align-items:center}
+    }
+    @media(max-width:1100px){
+      :root{--gutter:5vw}
+      .intro{padding-block:3.75rem}
+      .scene{width:52%}
+      .fact+.fact{padding-left:2.5vw}
+      .overview,.apply{column-gap:5.5vw}
+      .fact{column-gap:.78rem}
+      .actions{gap:1.12rem}
+      .intro p{max-width:89%}
+    }
+    @media(max-width:940px){
+      .fact svg{width:1.9rem;height:1.9rem}
+      .fact dt{font-size:.875rem}
+      .fact dd{font-size:1rem}
+      .intro{padding-block:3rem}
+      .intro p{font-size:1.05rem}
+      nav{font-size:.94rem;gap:1.2rem}
+      .brand{font-size:1.1rem}
+      .brand img{width:7rem}
+      .top{min-height:4.5rem}
+      .button{padding:.82rem 1.15rem}
+      .button,.flyer{font-size:.94rem;min-height:3rem}
+      .overview,.apply{column-gap:4vw}
+      .facts{grid-template-columns:1fr 1.17fr .79fr}
+    }
+    @media(max-width:780px){
+      :root{--gutter:6vw}
+      body{font-size:1rem}
+      .top{min-height:4.2rem;gap:0;flex-wrap:wrap}
+      .brand{font-size:1.05rem;gap:.85rem;min-height:4.2rem}
+      .brand span{padding-left:.85rem}
+      .brand img{width:6.75rem}
+      .js .menu{display:inline-flex;align-items:center;justify-content:center;width:2.75rem;height:2.75rem;margin-right:-.55rem;color:var(--navy)}
+      .menu svg{width:1.6rem;height:1.6rem}
+      .js .menu[aria-expanded="false"]+nav{display:none}
+      nav{display:flex;flex-wrap:wrap;justify-content:space-between;width:100%;padding:.85rem 0;border-top:1px solid var(--line);gap:1rem;font-size:.94rem}
+      .js nav{display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1.5rem;padding:.65rem 0}
+      .js nav a{padding:.55rem 0}
+      .hero{display:flex;flex-direction:column}
+      .intro{width:100%;padding:2.55rem 0 2.1rem}
+      h1{font-size:clamp(2.05rem,9.95vw,3.65rem);margin:1.13rem 0 1rem}
+      .intro p{max-width:32rem;width:100%;font-size:1.1rem}
+      .location{font-size:.81rem}
+      .actions{gap:.3rem 1.35rem;margin-top:1.5rem}
+      .scene{order:2;position:relative;width:100%;height:clamp(12rem,51vw,19rem);clip-path:none}
+      .scene img{object-position:50% 46%}
+      .facts{grid-template-columns:1fr;gap:1.23rem;padding-block:1.8rem}
+      .fact+.fact{padding:0;border:0}
+      .fact{column-gap:1.2rem}
+      .fact dd{font-size:1.125rem;margin:0}
+      .fact svg{width:1.95rem;height:1.95rem}
+      .overview,.apply{grid-template-columns:1fr;padding-block:2.58rem}
+      h2{font-size:1.85rem;margin-bottom:1rem}
+      .submission{padding:1.5rem}
+      .requirements li{gap:.75rem}
+      .requirements{gap:1.2rem}
+      footer .page{flex-direction:column;align-items:flex-start;padding-block:2rem}
+    }
+    @media(max-width:445px){
+      .flyer .long{display:none}
+      .flyer .short{display:inline}
+      .actions{gap:.85rem}
+    }
+    @media(max-width:375px){
+      .brand{font-size:.96rem;gap:.68rem}
+      .brand img{width:6rem}
+      .brand span{padding-left:.63rem}
+      .actions{gap:1rem}
+      .actions .button{padding:.6rem .9rem}
+      .actions a{font-size:.875rem;gap:.3rem}
+      .submission{padding:1.1rem}
+      .subject{flex-wrap:wrap}
+    }
+    @media(max-width:350px){
+      :root{--gutter:5vw}
+      .brand{font-size:.875rem;gap:.53rem}
+      .brand span{padding-left:.56rem}
+      .brand img{width:5.5rem}
+      .fact dd{font-size:1rem}
+      .fact{column-gap:.88rem}
+      .actions{gap:.65rem}
+      .intro p{font-size:1rem}
+      .intro{padding-block:2rem 1.55rem}
+    }
+    @media print{
+      @page{size:A4;margin:13mm}
+      :root{--gutter:0}
+      body{font-size:10.5pt}
+      .page{width:100%}
+      nav,.actions,.scene,.button,.js .copy,.js .menu,.hint,.explore,.skip{display:none}
+      .intro{padding:1rem 0;width:100%}
+      .intro p{font-size:12pt;max-width:none;width:100%}
+      h1{font-size:26pt;line-height:1.15;margin:.5rem 0}
+      h1 br{display:none}
+      h2{font-size:17pt;margin-bottom:.5rem}
+      .facts,.overview,.apply,footer .page{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem;padding:1rem 0}
+      .facts{grid-template-columns:repeat(3,1fr)}
+      .fact .symbol{display:none}
+      .fact{display:block}
+      .fact dd,.requirements p,.mail,.local,.note,footer .page{font-size:10pt}
+      .requirements{gap:.6rem;margin-top:.6rem}
+      .submission{padding:1rem}
+      .submission h3,h3{font-size:12pt}
+      .top{min-height:2rem}
+      .hero,.apply-bg{background:white}
+    }
+  </style>
+  <script>document.documentElement.classList.add('js')</script>
+  <style>
+    @font-face{font-family:Campus;src:url("assets/400Regular.woff") format("woff");font-weight:400;font-display:swap}
+    @font-face{font-family:Campus;src:url("assets/700Bold.woff") format("woff");font-weight:700;font-display:swap}
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="top page">
+      <a class="brand" href="#top"><img src="assets/kaist-logo.png" width="396" height="110" alt="KAIST"><span>School of Computing</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#program">Program</a>
+        <a href="#support">Support</a>
+        <a href="#apply">How to apply</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="page">
+        <div class="intro">
+          <div class="location">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5.8-8 12-8 12S4 15.8 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+            Daejeon, South Korea
+          </div>
+          <h1 id="title">Summer Research <br>Internship <em>2027</em></h1>
+          <p>Spend eight weeks on a research project with a professor and a mentor in a KAIST computing lab.</p>
+          <div class="actions">
+            <a class="button" href="#apply">How to apply</a>
+            <a class="flyer" aria-label="Download flyer (PDF)" href="assets/KAIST_SoC_Summer_Research_Internship_2027.pdf" download="KAIST_SoC_Summer_Research_Internship_2027.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></svg><span class="long">Download flyer (PDF)</span><span class="short">Flyer (PDF)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="scene"><img src="assets/kaist-1.jpg" width="1280" height="720" fetchpriority="high" alt="The KAIST campus in Daejeon at dusk."></div>
+    </section>
+    <dl class="facts page" aria-label="Key dates and places">
+      <div class="fact">
+        <dt>Planned research period</dt>
+        <dd><time datetime="2027-06-28">28 June</time> – <time datetime="2027-08-20">20 August 2027</time></dd>
+        <dd class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="2.4"/><path d="M3 9.5h18M7.5 2.5v4M16.5 2.5v4M7.5 13.5h.2m4.2 0h.2m4.2 0h.2M7.5 17.5h.2m4.2 0h.2"/></svg></dd>
+      </div>
+      <div class="fact">
+        <dt>Application deadline</dt>
+        <dd><time datetime="2027-01-06T23:59:00+09:00">6 January 2027, 23:59 KST</time></dd>
+        <dd class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.7 2.3"/></svg></dd>
+      </div>
+      <div class="fact">
+        <dt>Available places</dt>
+        <dd>Up to 20 students</dd>
+        <dd class="symbol" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="3.65"/><path d="M2 20v-1.3c0-3.3 3.3-5 7-5s7 1.7 7 5V20M16 4a3.65 3.65 0 0 1 0 7M18 14c2 .5 4 2 4 4.4V20"/></svg></dd>
+      </div>
+    </dl>
+    <div class="overview page">
+      <section id="program" aria-labelledby="program-title">
+        <h2 id="program-title">The research experience</h2>
+        <p>We welcome applications from <strong>undergraduates studying at universities outside Korea</strong>.</p>
+        <p>You’ll work with your host lab on a research question, discuss your progress halfway through the internship and present your findings in the final week.</p>
+        <p class="explore"><a href="https://cs.kaist.ac.kr/research/labs">Find a professor and research lab</a></p>
+      </section>
+      <section id="support" aria-labelledby="support-title">
+        <h2 id="support-title">Proposed support</h2>
+        <ul class="support">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21.2 2.8c1 1 .5 2.7-.8 4l-4.8 4.8 1.3 8.1-1.9 1.9-3.6-6.5-4.6 3.6-.1 2.1-1.2 1.1-1.2-2.6-2.5-1.2 1.1-1.2 2.3-.2 3.6-4.4-6.5-3.7 1.8-1.8 8.1 1.3 5-4.8c1.2-1.2 2.9-1.6 4-.5Z"/></svg><span>Round-trip airfare to South Korea</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5v15m19 0v-7q0-2.5-2.5-2.5h-7V16m-9.5 0h19"/><circle cx="7.3" cy="11.5" r="2.1"/></svg><span>Housing for all eight weeks</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8H5.5a2.5 2.5 0 0 1 0-5H18v5M3 5.5v12A2.5 2.5 0 0 0 5.5 20H20V8m1 4h-4a2 2 0 1 0 0 4h4Z"/></svg><span><strong>KRW 1,600,000</strong> in total for living expenses</span></li>
+        </ul>
+        <p class="note">Dates, placements and funding depend on final approval, host lab availability and KAIST visitor registration requirements.</p>
+      </section>
+    </div>
+    <section id="apply" class="apply-bg" aria-labelledby="apply-title">
+      <div class="apply page">
+        <div>
+          <h2 id="apply-title">How to apply</h2>
+          <p>Apply directly with <strong>one PDF in English</strong>. You do not need a recommendation letter or prior approval from a KAIST professor.</p>
+          <ol class="requirements">
+            <li><span class="num" aria-hidden="true">01</span><div><h3>CV and academic background</h3><p>Include your university, degree program, year of study, expected graduation date, grades and grading scale. Highlight relevant courses or projects.</p></div></li>
+            <li><span class="num" aria-hidden="true">02</span><div><h3>Research interests</h3><p>In a short paragraph, describe a question you want to explore, how your experience prepares you for it and why the project fits your preferred lab.</p></div></li>
+            <li><span class="num" aria-hidden="true">03</span><div><h3>Preferred KAIST supervisor and availability</h3><p>Name the KAIST professor you would most like to work with. You may add a second choice. Tell us whether you can attend all eight weeks and note any scheduling conflicts.</p></div></li>
+          </ol>
+        </div>
+        <div class="submission">
+          <h3>Email your application</h3>
+          <p>Apply by <strong>6 January 2027, 23:59 KST</strong>.</p>
+          <p class="local">That’s 21:59 in Vietnam and Thailand, and 22:59 in Malaysia on the same day.</p>
+          <div class="mail">
+            <p>Send your PDF to <a class="recipient" href="mailto:minsukk@kaist.ac.kr">minsukk@kaist.ac.kr</a>.</p>
+            <div class="subject-label">Email subject</div>
+            <div class="subject">
+              <span id="subject">[SoC 2027] University – Full name – Research area</span>
+              <button class="copy" type="button" aria-label="Copy email subject">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4q0-1-1-1H5q-2 0-2 2v9q0 1 2 1"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+            <span class="visually-hidden" id="status" role="status"></span>
+            <a class="button" href="mailto:minsukk@kaist.ac.kr?subject=%5BSoC%202027%5D%20University%20%E2%80%93%20Full%20name%20%E2%80%93%20Research%20area">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+              Open email draft
+            </a>
+            <p class="hint">Fill in the subject and attach your PDF before sending.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" aria-label="Contact">
+    <div class="page">
+      <p><strong>Min Suk Kang</strong>Chair, International Collaboration Committee, KAIST School of Computing</p>
+      <a href="mailto:minsukk@kaist.ac.kr">minsukk@kaist.ac.kr</a>
+    </div>
+  </footer>
+  <script>
+    // Serve the embedded PDF as a local file, without any request to a server.
+    const flyer = document.querySelector('.flyer')
+    if (flyer.href.startsWith('data:application/pdf;base64,') && window.URL?.createObjectURL) {
+      const binary = atob(flyer.href.split(',')[1])
+      const pdf = Uint8Array.from(binary, char => char.charCodeAt(0))
+      flyer.href = URL.createObjectURL(new Blob([pdf], {type: 'application/pdf'}))
+    }
+    const menu = document.querySelector('.menu')
+    const nav = document.querySelector('nav')
+    function setOpen(open) {
+      menu.setAttribute('aria-expanded', String(open))
+      menu.querySelector('path').setAttribute('d', open ? 'M5 5l14 14M5 19 19 5' : 'M3 6h18M3 12h18M3 18h18')
+    }
+    menu.addEventListener('click', () => setOpen(menu.getAttribute('aria-expanded') !== 'true'))
+    nav.addEventListener('click', () => setOpen(false))
+    document.querySelector('.brand').addEventListener('click', () => setOpen(false))
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+        setOpen(false)
+        menu.focus()
+      }
+    })
+    const subject = document.getElementById('subject')
+    const copy = document.querySelector('.copy')
+    const statusText = document.getElementById('status')
+    let timeout
+    copy.addEventListener('click', async () => {
+      clearTimeout(timeout)
+      let done = false
+      try {
+        await navigator.clipboard.writeText(subject.textContent)
+        done = true
+      } catch {
+        const selection = window.getSelection()
+        selection.selectAllChildren(subject)
+        try { done = document.execCommand('copy') } catch {}
+        if (done) selection.removeAllRanges()
+      }
+      copy.querySelector('span').textContent = done ? 'Copied' : 'Selected'
+      statusText.textContent = done ? 'Subject copied.' : 'Subject selected. Use the copy command on your device.'
+      timeout = setTimeout(() => {
+        copy.querySelector('span').textContent = 'Copy'
+        statusText.textContent = ''
+      }, 2500)
+    })
+  </script>
+
+  <!-- The DM Sans font license is included in assets/OFL.txt. -->
+</body>
+</html>
